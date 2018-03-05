@@ -2,15 +2,15 @@
                                                     
                                                    YOUTUBE-API
 
-Objective:
+**Objective:**
 
 To Create an application which displays the desired videos based on the keywords entered by the user in the search tab.
 
-Features of the application: 
+**Features of the application: **
 
 This application consists of home page where users can enter their search words in the search tab. Based on the users input the desired YouTube videos are displayed. YouTube-API is used to display the videos based on the key word given by user. This application is made responsive.
 
-Steps of Execution: 
+**Steps of Execution:** 
 
 This screenshot shows the home page where user can search the videos.
 
@@ -34,7 +34,7 @@ On resizing the window, the content in the web page also responds to it. Followi
  
 ![a](https://github.com/Ravali2007/CS5590-490/blob/master/ASSIGNMENT-3/Documentation/Youtube%20api/responsive2.PNG)
 
-Code Snippets:
+**Code Snippets:**
 
 Following are code snippets of java script, app.js
 
