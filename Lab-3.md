@@ -6,7 +6,7 @@
 
 To Create an application which displays the desired videos based on the keywords entered by the user in the search tab.
 
-**Features of the application: **
+**Features of the application:**
 
 This application consists of home page where users can enter their search words in the search tab. Based on the users input the desired YouTube videos are displayed. YouTube-API is used to display the videos based on the key word given by user. This application is made responsive.
 
