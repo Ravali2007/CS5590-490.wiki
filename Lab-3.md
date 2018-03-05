@@ -13,21 +13,36 @@ This application consists of home page where users can enter their search words 
 Steps of Execution: 
 
 This screenshot shows the home page where user can search the videos.
+
+![a](https://github.com/Ravali2007/CS5590-490/blob/master/ASSIGNMENT-3/Documentation/Youtube%20api/home%20page.PNG)
  
 Desired videos on keyword “Data Driven Documents” are displayed.
+
+![a](https://github.com/Ravali2007/CS5590-490/blob/master/ASSIGNMENT-3/Documentation/Youtube%20api/videos%20on%20keyword.PNG)
  
 Videos on keyword “Java Programming” are shown in following screenshot.
+
+![a](https://github.com/Ravali2007/CS5590-490/blob/master/ASSIGNMENT-3/Documentation/Youtube%20api/keyword1.PNG)
  
 Videos on keyword “UMKC” are shown in following screenshot.
+
+![a](https://github.com/Ravali2007/CS5590-490/blob/master/ASSIGNMENT-3/Documentation/Youtube%20api/keyword2.PNG)
  
 On resizing the window, the content in the web page also responds to it. Following two screenshots shows the feature of responsive web design.
- 
 
+![a](https://github.com/Ravali2007/CS5590-490/blob/master/ASSIGNMENT-3/Documentation/Youtube%20api/responsive1.PNG)
  
+![a](https://github.com/Ravali2007/CS5590-490/blob/master/ASSIGNMENT-3/Documentation/Youtube%20api/responsive2.PNG)
 
 Code Snippets:
 
 Following are code snippets of java script, app.js
+
+![a](https://github.com/Ravali2007/CS5590-490/blob/master/ASSIGNMENT-3/Documentation/Youtube%20api/code%20request.PNG)
+
+![a](https://github.com/Ravali2007/CS5590-490/blob/master/ASSIGNMENT-3/Documentation/Youtube%20api/code%20response.PNG)
+
+![a](https://github.com/Ravali2007/CS5590-490/blob/master/ASSIGNMENT-3/Documentation/Youtube%20api/code%20api.PNG)
  
  
 
