@@ -57,6 +57,8 @@ Features of the application:
 Viewed the twitter friends list using DATA DRIVEN VISUALIZATION (tree and map)
 
 Screenshots: 
+
+![a](https://github.com/Ravali2007/CS5590-490/blob/master/ASSIGNMENT-3/Documentation/twitter%20api/map.PNG)
  
 
  
