@@ -45,6 +45,31 @@ Following are code snippets of java script, app.js
 ![a](https://github.com/Ravali2007/CS5590-490/blob/master/ASSIGNMENT-3/Documentation/Youtube%20api/code%20api.PNG)
  
  
+              TWITTER FRIENDS LIST 
+
+             DATA DRIVEN VISUALIZATZION
+Objective:
+
+Get the twitter friends list using twitter API and visualize them through D3.JS
+
+Features of the application: 
+
+Viewed the twitter friends list using DATA DRIVEN VISUALIZATION (tree and map)
+
+Screenshots: 
+ 
+
+ 
+
+
+References: 
+https://github.com/d3/d3/wiki
+
+https://developers.google.com/youtube/v3/code_samples/javascript
+
+https://developers.google.com/youtube/v3/getting-started
+
+
 
  
 
