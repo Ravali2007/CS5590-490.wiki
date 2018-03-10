@@ -12,3 +12,17 @@ In use case, add update and delete functionality (user should able to update the
 
 SCREENSHOTS OF TASK:
 
+![a](https://github.com/Ravali2007/CS5590-490/blob/master/Inclass%20Tasks/InclassTask7/Documentation/add%20a%20new%20book.png)
+
+![a](https://github.com/Ravali2007/CS5590-490/blob/master/Inclass%20Tasks/InclassTask7/Documentation/after%20adding.png)
+
+![a](https://github.com/Ravali2007/CS5590-490/blob/master/Inclass%20Tasks/InclassTask7/Documentation/after%20editing.png)
+
+![a](https://github.com/Ravali2007/CS5590-490/blob/master/Inclass%20Tasks/InclassTask7/Documentation/delete.png)
+
+IN DATABASE:
+
+![a](https://github.com/Ravali2007/CS5590-490/blob/master/Inclass%20Tasks/InclassTask7/Documentation/database%20delete.PNG)
+
+
+
