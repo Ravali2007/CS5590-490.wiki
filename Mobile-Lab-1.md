@@ -8,6 +8,7 @@
  To Create an Android application in which user can Sign Up if he doesn’t have an account, Sign in Manually and using Facebook.
 
 **Features of the application: **
+
 • Sign In using credentials (Manual Login)
 
 • Sign Up for new profile registration
