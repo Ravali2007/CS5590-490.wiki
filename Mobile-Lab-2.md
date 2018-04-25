@@ -56,18 +56,31 @@ When the button “Scan Face” is clicked, the face detection app asks for the 
 Steps of Execution: 
 
 The Home Page of Face Detection App:
+
+![a](https://github.com/Ravali2007/CS5590-490/blob/master/MOBILE%20ASSIGNMENT-2/Documentation/FD-1.png)
                            
 After scanning the face, the following attributes are displayed as output.
-                                       
-                                       
+
+![a](https://github.com/Ravali2007/CS5590-490/blob/master/MOBILE%20ASSIGNMENT-2/Documentation/FD-2.png)
+
+![a](https://github.com/Ravali2007/CS5590-490/blob/master/MOBILE%20ASSIGNMENT-2/Documentation/FD-3.png)
+                                                                              
 Different image is given as input
-                                         
-                                         
+
+![a](https://github.com/Ravali2007/CS5590-490/blob/master/MOBILE%20ASSIGNMENT-2/Documentation/FD-4.png)
+
+![a](https://github.com/Ravali2007/CS5590-490/blob/master/MOBILE%20ASSIGNMENT-2/Documentation/FD-5.png)
+                                                                                  
 If the image is not clear, the app cannot scan and displays following output.
-                                        
+
+![a](https://github.com/Ravali2007/CS5590-490/blob/master/MOBILE%20ASSIGNMENT-2/Documentation/FD-8.png)
+
 Code Snippets: MainActivity.java
- 
- 
+
+![a](https://github.com/Ravali2007/CS5590-490/blob/master/MOBILE%20ASSIGNMENT-2/Documentation/FD%20code1.PNG)
+
+![a](https://github.com/Ravali2007/CS5590-490/blob/master/MOBILE%20ASSIGNMENT-2/Documentation/FD-Code%202.PNG)
+
 References:
 
 https://developers.google.com/vision/android/detect-faces-tutorial
