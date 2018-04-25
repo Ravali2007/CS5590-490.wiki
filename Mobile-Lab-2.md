@@ -14,21 +14,33 @@ When a user clicks on start pedometer button, it starts counting the steps and d
 Steps of Execution: 
 
 Home page of Step Counter App
+
+![a](https://github.com/Ravali2007/CS5590-490/blob/master/MOBILE%20ASSIGNMENT-2/Documentation/SC-1.png)
                                                      
 When the user clicks the start pedometer button and starts moving, app starts counting the steps.
 Following are the screenshots which displays the increment in steps
-                                       
-                                       
-                                        
 
-                                        
-                                         
+![a](https://github.com/Ravali2007/CS5590-490/blob/master/MOBILE%20ASSIGNMENT-2/Documentation/SC-2.png)
+
+![a](https://github.com/Ravali2007/CS5590-490/blob/master/MOBILE%20ASSIGNMENT-2/Documentation/SC-3.png)
+
+![a](https://github.com/Ravali2007/CS5590-490/blob/master/MOBILE%20ASSIGNMENT-2/Documentation/SC-4.png)
+                                       
+![a](https://github.com/Ravali2007/CS5590-490/blob/master/MOBILE%20ASSIGNMENT-2/Documentation/SC-5.png)
+
+![a](https://github.com/Ravali2007/CS5590-490/blob/master/MOBILE%20ASSIGNMENT-2/Documentation/SC-7.png)
+                                       
 On clicking Stop Pedometer button, the pedometer stops.
+
+![a](https://github.com/Ravali2007/CS5590-490/blob/master/MOBILE%20ASSIGNMENT-2/Documentation/ST-8.png)
                                          
 Code Snippets: activity_main.xml
+
+![a](https://github.com/Ravali2007/CS5590-490/blob/master/MOBILE%20ASSIGNMENT-2/Documentation/Code1.PNG)
  
 MainActivity.java
  
+![a](https://github.com/Ravali2007/CS5590-490/blob/master/MOBILE%20ASSIGNMENT-2/Documentation/code2.PNG)
 
 
 **FACE DETECTION APP**
